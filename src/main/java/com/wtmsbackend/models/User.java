@@ -62,8 +62,9 @@ public class User implements UserDetails {
     @Column(nullable = true)
     private Gender gender;
 
-//    @Column(nullable = true)
-//    private String imageUrl;
+
+    @Column(nullable = true)
+    private String imageUrl;
 
     @Column(name = "date_of_birth", nullable = true)
     private LocalDate dateOfBirth;

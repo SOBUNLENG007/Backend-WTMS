@@ -1,4 +1,3 @@
-// dto/response/UserResponse.java
 package com.wtmsbackend.dto.response;
 
 import lombok.AllArgsConstructor;
@@ -15,6 +14,7 @@ public class UserResponse {
     private String  firstName;
     private String  lastName;
     private String  email;
+    private String  imageUrl;
     private String  phoneNumber;
     private String  address;
     private Boolean status;

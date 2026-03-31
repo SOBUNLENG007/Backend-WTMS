@@ -61,6 +61,8 @@ public class UserServiceImp implements UserService {
 
         logger.info("Request data {}", request);
 
+
+
         if (userRepository.existsByEmail(request.getEmail())) {
             throw new RuntimeException("Email already exists!");
         }
@@ -137,7 +139,7 @@ public class UserServiceImp implements UserService {
 
         logger.info("Response  :{}", user);
 
-        return UserResponse.builder().id(user.getId()).firstName(user.getFirstName()).lastName(user.getLastName()).email(user.getEmail()).phoneNumber(user.getPhoneNumber()).address(user.getAddress()).status(user.getStatus()).departmentId(user.getDepartment() != null ? user.getDepartment().getId() : null).departmentName(user.getDepartment() != null ? user.getDepartment().getName() : null).role(user.getRole() != null ? user.getRole().name() : null).build();
+        return UserResponse.builder().id(user.getId()).firstName(user.getFirstName()).lastName(user.getLastName()).email(user.getEmail()).imageUrl(user.getImageUrl()).phoneNumber(user.getPhoneNumber()).address(user.getAddress()).status(user.getStatus()).departmentId(user.getDepartment() != null ? user.getDepartment().getId() : null).departmentName(user.getDepartment() != null ? user.getDepartment().getName() : null).role(user.getRole() != null ? user.getRole().name() : null).build();
     }
 
     @Override

@@ -81,7 +81,7 @@ public class UserRequest {
             message = "Password must be at least 8 characters long and include uppercase, lowercase, numbers, and special characters"
     )
     private String password;
-
+    private String imageUrl;
     private String phoneNumber;
     private String address;
     private Integer departmentId;
